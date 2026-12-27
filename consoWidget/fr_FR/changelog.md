@@ -1,3 +1,6 @@
+## 0.11 (26/12/2026)
+- Ajout d'une tuile graphique qui remplace les tuiles 7 jours, semaines et 12 mois. Merci à MathieuMa (Activation dans la configuration du plugin, elle remplace le choix 7 jours)
+
 ## 0.10 (04/05/2024)
 - Ajout d'une option dans la configuration pour basculer en utilisation iframe (utilisateur safari Mac et Iphone)
 
