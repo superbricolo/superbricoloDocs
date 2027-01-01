@@ -20,6 +20,8 @@ Exemple de graphique :
 
 ![Screenshot](../images/Configuration.png)
 
+![Screenshot](../images/Configuration2.png)
+
 ### Affichage des tuiles
 
 Ce réglage s'applique à tous les équipements qui n'ont pas leur propre réglage.
